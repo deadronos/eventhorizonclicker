@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap');
+
+:root {
+  --space-black: #0B0C10;
+  --panel-bg: #1F2833;
+  --neon-cyan: #66FCF1;
+  --teal-muted: #45A29E;
+  --neon-purple: #7A04EB;
+  --text-primary: #C5C6C7;
+  --text-active: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: var(--space-black);
+  color: var(--text-primary);
+  overflow: hidden; /* Prevent scrolling for the game */
+}
+
+h1, h2, h3, h4, .orbitron {
+  font-family: 'Orbitron', sans-serif;
+}
+
+/* Base button styles */
+button {
+  font-family: 'Orbitron', sans-serif;
+  background: transparent;
+  border: 1px solid var(--neon-cyan);
+  color: var(--neon-cyan);
+  padding: 8px 16px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+}
+
+button:hover:not(:disabled) {
+  background: rgba(102, 252, 241, 0.1);
+  box-shadow: 0 0 10px rgba(102, 252, 241, 0.5);
+  color: var(--text-active);
+}
+
+button:disabled {
+  border-color: #333;
+  color: #555;
+  cursor: not-allowed;
+}
+
+/* Layout */
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+}
+
+.main-view {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.shop-sidebar {
+  width: 350px;
+  background-color: var(--panel-bg);
+  border-left: 2px solid var(--neon-purple);
+  padding: 20px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Scrollbar for sidebar */
+.shop-sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+.shop-sidebar::-webkit-scrollbar-track {
+  background: var(--space-black);
+}
+.shop-sidebar::-webkit-scrollbar-thumb {
+  background: var(--neon-purple);
+  border-radius: 4px;
+}
+
+/* Animations */
+@keyframes pulseGlow {
+  0% { box-shadow: 0 0 20px var(--neon-purple), inset 0 0 20px #000; }
+  50% { box-shadow: 0 0 50px var(--neon-purple), inset 0 0 40px var(--neon-purple); }
+  100% { box-shadow: 0 0 20px var(--neon-purple), inset 0 0 20px #000; }
+}
+
+@keyframes floatNumber {
+  0% { opacity: 1; transform: translateY(0) scale(1); }
+  100% { opacity: 0; transform: translateY(-50px) scale(1.5); }
+}
