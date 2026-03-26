@@ -1,10 +1,9 @@
-import React from 'react';
+import { Singularity } from './Singularity';
 
-export const GameView: React.FC = () => {
+export const GameView = () => {
   return (
     <div className="main-view">
-      <h1 className="orbitron">Singularity</h1>
-      {/* Black Hole Component Will Go Here */}
+      <Singularity />
     </div>
   );
 };

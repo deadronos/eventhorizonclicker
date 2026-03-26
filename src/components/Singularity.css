@@ -17,6 +17,9 @@
   width: 250px;
   height: 250px;
   background-color: var(--space-black);
+  background-image: url('/black_hole.png');
+  background-size: cover;
+  background-position: center;
   border-radius: 50%;
   box-shadow: 0 0 30px var(--neon-purple), inset 0 0 30px #000;
   cursor: pointer;
